@@ -1,0 +1,15 @@
+{
+  "name": "Aqua Slide Racer",
+  "short_name": "AquaSlide",
+  "description": "3D water slide racing game",
+  "start_url": "/Aqua-park-take-3/",
+  "scope": "/Aqua-park-take-3/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#0a1628",
+  "theme_color": "#0099dd",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
